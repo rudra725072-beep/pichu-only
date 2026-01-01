@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Pichu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(#f6efe8, #f2e6dc);
+    font-family: 'Playfair Display', serif;
+    overflow-x: hidden;
+}
+
+/* PASSWORD SCREEN */
+#lockScreen {
+    position: fixed;
+    inset: 0;
+    background: #f4efe9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+#lockScreen h1 {
+    font-family: 'Pacifico', cursive;
+    color: #5a3e36;
+}
+
+#lockScreen input {
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #8b5e3c;
+    margin-top: 15px;
+    text-align: center;
+}
+
+#lockScreen button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #8b5e3c;
+    color: white;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #5a3e36;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #6f452e;
+    margin-bottom: 40px;
+}
+
+.line, .poem-line {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1.2s ease;
+    font-size: 1.3rem;
+    color: #3e2c28;
+    margin: 22px 0;
+    line-height: 1.8;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.highlight {
+    color: #8b5e3c;
+    cursor: pointer;
+}
+
+.doodles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.doodle {
+    position: absolute;
+    font-size: 1.8rem;
+    animation: float 10s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-40px);}
+    100% {transform: translateY(0);}
+}
+
+.click-heart {
+    font-size: 2.5rem;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.click-heart:hover {
+    transform: scale(1.3);
+}
+
+.hidden-note {
+    display: none;
+    color: #5a3e36;
+    font-size: 1.2rem;
+}
+
+.button {
+    margin-top: 70px;
+    padding: 15px 34px;
+    border: none;
+    background: #8b5e3c;
+    color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.final {
+    display: none;
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    margin-top: 50px;
+    color: #5a3e36;
+}
+
+audio { display: none; }
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen">
+    <h1>For Pichu 🌸</h1>
+    <p>Enter the password, love 🤍</p>
+    <input type="password" id="password" placeholder="••••••••••">
+    <button onclick="unlock()">Open</button>
+</div>
+
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_3c8b1b07b1.mp3">
+</audio>
+
+<div class="doodles">
+    <div class="doodle" style="top:10%; left:15%;">🌸</div>
+    <div class="doodle" style="top:30%; left:80%;">✨</div>
+    <div class="doodle" style="top:70%; left:10%;">💫</div>
+    <div class="doodle" style="top:60%; left:85%;">🌙</div>
+</div>
+
+<div class="container">
+    <h1>Dear Pichu ❤️</h1>
+    <div class="subtitle">— from Kookie, always yours —</div>
+
+    <p class="line">This isn’t just a letter.</p>
+    <p class="line">It’s me, Kookie… choosing you.</p>
+
+    <p class="line">My ego once spoke loudly,</p>
+    <p class="line">but my heart always whispered <span class="highlight">Pichu</span>.</p>
+
+    <!-- POEM 1 -->
+    <p class="poem-line">In my eyes… your beauty is quite a spell… 🪄</p>
+    <p class="poem-line">A charm… that no words could ever tell… 👀❄️</p>
+    <p class="poem-line">In your smile lies the charm… 💫</p>
+    <p class="poem-line">Secret of beauty… one so warm… 🌸</p>
+
+    <p class="poem-line">Holi arrives with its colours… so bold… 🎨</p>
+    <p class="poem-line">And finds their grace in your smile untold… 🎀💫</p>
+    <p class="poem-line">Gulaal finds its beauty upon your face… 👀❄️</p>
+    <p class="poem-line">As your glow… gives it a gentle grace… 🙈💘</p>
+
+    <p class="poem-line">Don’t ever say… your charm’s a miss… 🥀</p>
+    <p class="poem-line">As I just want… to bloom it with a kiss… 🙈🎀🌸</p>
+
+    <!-- POEM 2 -->
+    <p class="poem-line">Your face’s grace… and the charm it holds…</p>
+    <p class="poem-line">I searched for beauty beneath…</p>
+    <p class="poem-line">the answer came simple and true…</p>
+    <p class="poem-line">She’s the one… I need. 🥀❤️🫶🏻🍫</p>
+
+    <div class="click-heart" onclick="revealNote()">💖</div>
+    <div class="hidden-note" id="note">
+        Every word here is from Kookie’s heart to Pichu.
+    </div>
+
+    <button class="button" onclick="finalReveal()">One last thing…</button>
+
+    <div class="final" id="final">
+        I choose you, Pichu.<br>
+        Again. Always.<br>
+        — Yours, Kookie ❤️
+    </div>
+</div>
+
+<script>
+const elements = document.querySelectorAll('.line, .poem-line');
+let i = 0;
+
+function revealText() {
+    if (i < elements.length) {
+        elements[i].classList.add('show');
+        i++;
+        setTimeout(revealText, 900);
+    }
+}
+revealText();
+
+function revealNote() {
+    document.getElementById('note').style.display = 'block';
+}
+
+function finalReveal() {
+    document.getElementById('final').style.display = 'block';
+}
+
+function unlock() {
+    const pass = document.getElementById('password').value;
+    if (pass === "always_yours_kookie") {
+        document.getElementById('lockScreen').style.display = 'none';
+    } else {
+        alert("Wrong password, try again 🤍");
+    }
+}
+</script>
+
+</body>
+</html>
